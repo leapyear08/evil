@@ -5,13 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
-<body>
-    <p>Testing multipages</p>
-    <h6>btw idk why red wanted me to pick this song amber blame them lol</h5>
+<body bgcolor="black">
+    <p style="color: azure;">Testing multipages</p>
+    <h5 style="color: azure;">btw idk why red wanted me to pick this song amber blame them lol</h5>
     <audio controls autoplay src="MusicAndVideo/redsuggestion.mp3"></audio>
     <br>
-    <a href="https://youtu.be/o84vJH19toI?si=8RIR3tiqTaQjQ8os">
-    <img src="images/ralsmirk.jpg" height="400" width="125" title="ralsomething or whatever">
-    </a>
+    <img src="images/ralsmirk.jpg" id="ralsomething" height="400" width="125" title="ralsomething or whatever">
+    <br>
+    <button id="evil" style="background-color: rgb(70, 70, 70);color: rgb(96, 219, 228);border-radius: 5px;size: 200px;" onclick="widen()"> WIDEN HIM</button>
+    <script>
+        function widen(){
+        var ral = document.getElementById("ralsomething");
+        var alive = ral.clientHeight;
+        var fat = ral.clientWidth
+        var btn = document.getElementById("evil")
+        if(alive <= 25){
+            ral.style.height = (alive - 25) + "px"
+            ral.style.width = (fat + 25) + "px"
+            btn.disabled = true
+            alert("you fucking killed him")
+            window.location.href = "MusicAndVideo/ralEXPLODE.mp4"
+        } else {
+            ral.style.height = (alive - 25) + "px"
+            ral.style.width = (fat + 25) + "px"
+        }
+    }
+    </script>
 </body>
 </html>
